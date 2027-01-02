@@ -36,3 +36,5 @@ CMakeFiles/
 kvc2/
 sched/
 *.png
+
+/tmp/

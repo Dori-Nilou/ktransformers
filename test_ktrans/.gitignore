@@ -1,0 +1,22 @@
+# Local machine env, non-formal local reports & raw benchmark results (FineMoE-aligned)
+bench_latency/env.sh
+bench_latency/results/
+bench_latency/local_reports/
+bench_latency/run_scripts/custom_scripts/
+
+# Build, cache, logs & profiling artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+*.log
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+*.trace.json
+tmp/
+
+# Keep generated report figures trackable despite root .gitignore's *.png rule
+!bench_latency/reports/**/*.png
